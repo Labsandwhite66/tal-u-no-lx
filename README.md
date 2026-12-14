@@ -69,3 +69,4 @@ It depends on the model you load. Small quantized models run in a few gigabytes,
 Tal U No Lx is an independent local AI workspace. Windows is a trademark of Microsoft Corporation. Model formats and third-party model licenses remain with their respective owners.
 
 <!-- m:f9bc940c78 -->
+
